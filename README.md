@@ -61,7 +61,7 @@ Sistemas internos para professores e funcionários com Java, Spring Boot, Angula
 
 ## Projetos
 
-### 🩺 [Docclin](https://github.com/LuixCarlos00/saudeConecta-backend)
+### 🩺 [Docclin](https://docclin.com.br/)
 
 Plataforma web full-stack para gestão de clínicas médicas. Inclui agendamento de consultas, prontuário
 eletrônico, geração de receitas, atestados e pedidos de exame em PDF, dashboards por perfil (Admin,
