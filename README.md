@@ -1,73 +1,108 @@
-<br clear="both">
+# Luiz Carlos
 
-<h3 align="left">Ola sou Luiz Carlos, progamador, desenvolvedor e apaixonados por jogos</h3> <br>
- 
+**Desenvolvedor de Software · Java & Spring Boot · Angular**
 
-###
+Construo sistemas que duram. Hoje desenvolvo o SaaS (software como serviço) **Projuris**, na **Softplan**,
+com Java, Spring Boot, RabbitMQ e Angular. Antes disso, modernizei os sistemas internos usados por
+professores e funcionários da UNIFOR-MG. Programo desde 2019 e sou apaixonado por tecnologia e jogos 🎮.
 
-<div align="left">
- 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="30" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="30" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="30" alt="microsoftsqlserver logo"  />
-</div>
+🌐 [Portfólio](https://luizcarlos-cv.netlify.app/#/) · 💼 [LinkedIn](https://www.linkedin.com/in/luixcarlos00)
 
-###
+---
 
-<div align="left">
-  <a href="https://www.instagram.com/luix00c/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="luixcarlos00gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/luixcarlos00" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-    <a href="https://luizcarlos-cv.netlify.app/#/" target="_blank">
-    <img src="https://static.vecteezy.com/system/resources/previews/012/591/917/original/programmer-icon-illustration-vector.jpg" height="35" alt="Portifolho  logo"  />
-  </a>
- 
-   <img src="https://profile-counter.glitch.me/LuixCarlos00/count.svg?"  />
+## O que eu resolvo
 
- 
-</div>
+**Back-end que aguenta produção.**
+Desenvolvo funcionalidades novas do Projuris em um time multidisciplinar: APIs com Java 17/21 e
+Spring Boot, mensageria com RabbitMQ, integrações por webhooks e entrega contínua com CI/CD.
 
-  
-<br clear="both">
+**Modernização de sistemas legados.**
+Na UNIFOR-MG, refiz e modernizei os sistemas internos da universidade, trabalhando lado a lado com
+quem usava no dia a dia. O resultado foi uma rotina mais simples para a equipe e dados mais confiáveis.
 
-<div ">
-  <img src="https://github-readme-stats.vercel.app/api?username=LuixCarlos00&hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=true&theme=rose_pine&locale=pt-br&hide_border=true&order=1" height="150" alt="stats graph" />
-  
- 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=LuixCarlos00&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=rose_pine&hide_border=false&order=2" height="150" alt="languages graph" />
+**Do banco à tela.**
+Entrego a feature inteira: modelagem de dados, API REST segura (Spring Security + JWT) e uma interface
+responsiva em Angular.
 
-   <img src="https://streak-stats.demolab.com?user=LuixCarlos00&locale=pt-br&mode=weekly&theme=rose_pine&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph" /> 
+---
 
-  </div>
- 
-  
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuixCarlos00&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
- 
+## Stack
 
-###
+![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
+**Linguagens:** Java · TypeScript · Python · SQL
+
+**Back-end:** Spring Boot · Spring Security · JPA · JWT · RabbitMQ · Webhooks · Maven
+
+**Front-end:** Angular · Angular Material · HTML · CSS
+
+**Dados:** PostgreSQL · MongoDB · SQL Server · MySQL
+
+**Práticas:** Docker · CI/CD · TDD · Scrum
+
+---
+
+## Experiência
+
+**Desenvolvedor de Software** — Softplan · _mar 2025 – atual_
+Novas funcionalidades do SaaS Projuris com Java 17/21, Spring Boot, Docker, RabbitMQ, MongoDB e PostgreSQL.
+
+**Desenvolvedor de Sistemas** — UNIFOR-MG · _mar 2023 – mar 2025_
+Sistemas internos para professores e funcionários com Java, Spring Boot, Angular e SQL Server.
+
+---
+
+## Projetos
+
+### 🩺 [Docclin](https://github.com/LuixCarlos00/saudeConecta-backend)
+
+Plataforma web full-stack para gestão de clínicas médicas. Inclui agendamento de consultas, prontuário
+eletrônico, geração de receitas, atestados e pedidos de exame em PDF, dashboards por perfil (Admin,
+Médico e Secretária), notificações por e-mail/SMS e login com JWT + verificação em duas etapas.
+[Back-end](https://github.com/LuixCarlos00/saudeConecta-backend) · [Front-end](https://github.com/LuixCarlos00/saudeConecta-frontend)
+
+`Java 17` · `Spring Boot` · `Spring Security` · `JWT` · `Angular 17` · `TypeScript` · `MySQL` · `Twilio`
+
+### 🚗 [Gestão de Frota de Veículos](https://github.com/LuixCarlos00/Software_Gestao_de_EntradaSaida_de_Veiculos)
+
+Aplicação desktop para controlar a frota de uma empresa: veículos, funcionários, manutenções, gastos,
+requisições de compra com aprovação e relatórios, com login por perfil.
+
+`Java` · `Java Swing` · `MySQL` · `JDBC`
+
+### 🔪 [Canivete Digital](https://github.com/LuixCarlos00/Canivete-Digital)
+
+A partir de um link do YouTube, descreve e resume o vídeo em poucos segundos.
+
+`Python` · `IA generativa`
+
+### 🎙️ [Assistente de IA com Voz](https://github.com/LuixCarlos00/Chat_Boot)
+
+Chatbot que conversa por voz: reconhece a fala, responde com o Google Gemini e lê a resposta em voz alta.
+
+`Python` · `Gemini API` · `SpeechRecognition` · `pyttsx3`
+
+---
+
+## Formação
+
+**Bacharelado em Ciência da Computação** — UNIFOR-MG
+**Tecnólogo em Análise e Desenvolvimento de Sistemas**
+**Especialização em Desenvolvimento de Aplicações de IA Generativa**
+**Alura** — Spring Boot 3, Java e JPA, TDD com Java, Maven, Java Servlet e Angular
+
+---
+
+## Contato
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-000000?logo=googlechrome&logoColor=white)](https://luizcarlos-cv.netlify.app/#/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luixcarlos00)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:luixcarlos00@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/luix00c/)
