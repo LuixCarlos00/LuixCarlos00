@@ -66,7 +66,7 @@ Sistemas internos para professores e funcionários com Java, Spring Boot, Angula
 Plataforma web full-stack para gestão de clínicas médicas. Inclui agendamento de consultas, prontuário
 eletrônico, geração de receitas, atestados e pedidos de exame em PDF, dashboards por perfil (Admin,
 Médico e Secretária), notificações por e-mail/SMS e login com JWT + verificação em duas etapas.
-[Back-end](https://github.com/LuixCarlos00/saudeConecta-backend) · [Front-end](https://github.com/LuixCarlos00/saudeConecta-frontend)
+[Back-end](https://github.com/LuixCarlos00/saudeConecta-backend) · [Front-end](https://github.com/LuixCarlos00/saudeConecta-frontend) · [Apresentação (PDF)](docs/docclin-apresentacao.pdf)
 
 `Java 17` · `Spring Boot` · `Spring Security` · `JWT` · `Angular 17` · `TypeScript` · `MySQL` · `Twilio`
 
