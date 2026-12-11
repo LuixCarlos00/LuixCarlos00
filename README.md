@@ -70,6 +70,14 @@ Médico e Secretária), notificações por e-mail/SMS e login com JWT + verifica
 
 `Java 17` · `Spring Boot` · `Spring Security` · `JWT` · `Angular 17` · `TypeScript` · `MySQL` · `Twilio`
 
+### 🔎 [Find People](https://github.com/LuixCarlos00/find-people)
+
+Aplicativo desktop para consultar empresas e pessoas em fontes públicas brasileiras: dados e quadro societário
+de um CNPJ pela BrasilAPI, rede de empresas ligadas em até 4 níveis, consulta de CNPJs em lote e busca de
+registros no Portal da Transparência e no Jusbrasil. Consultas paralelas com fila, cache e controle de limite.
+
+`Python` · `Tkinter` · `asyncio` · `aiohttp` · `Playwright` · `BrasilAPI` · `pytest`
+
 ### 🚗 [Gestão de Frota de Veículos](https://github.com/LuixCarlos00/Software_Gestao_de_EntradaSaida_de_Veiculos)
 
 Aplicação desktop para controlar a frota de uma empresa: cadastro de veículos, funcionários e fornecedores,
