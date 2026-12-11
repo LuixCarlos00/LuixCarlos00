@@ -72,22 +72,20 @@ Médico e Secretária), notificações por e-mail/SMS e login com JWT + verifica
 
 ### 🚗 [Gestão de Frota de Veículos](https://github.com/LuixCarlos00/Software_Gestao_de_EntradaSaida_de_Veiculos)
 
-Aplicação desktop para controlar a frota de uma empresa: veículos, funcionários, manutenções, gastos,
-requisições de compra com aprovação e relatórios, com login por perfil.
+Aplicação desktop para controlar a frota de uma empresa: cadastro de veículos, funcionários e fornecedores,
+registro de entradas e saídas com quilometragem, requisições de compra e relatório de gastos por veículo em PDF.
+[Apresentação (PDF)](https://github.com/LuixCarlos00/Software_Gestao_de_EntradaSaida_de_Veiculos/blob/master/docs/apresentacao.pdf)
 
-`Java` · `Java Swing` · `MySQL` · `JDBC`
+`Java` · `Java Swing` · `MySQL` · `JDBC` · `iText`
 
 ### 🔪 [Canivete Digital](https://github.com/LuixCarlos00/Canivete-Digital)
 
-A partir de um link do YouTube, descreve e resume o vídeo em poucos segundos.
+Várias ferramentas do dia a dia num só programa, rodando no computador: baixar vídeos e áudios do YouTube,
+transcrever fala em texto (Google ou Whisper offline) com resumo, juntar, dividir, comprimir e converter PDFs,
+converter imagens e gerar QR Codes. Instalador de um comando para Windows, Linux e macOS e 456 testes automatizados.
+[Apresentação (PDF)](https://github.com/LuixCarlos00/Canivete-Digital/blob/main/docs/apresentacao.pdf)
 
-`Python` · `IA generativa`
-
-### 🎙️ [Assistente de IA com Voz](https://github.com/LuixCarlos00/Chat_Boot)
-
-Chatbot que conversa por voz: reconhece a fala, responde com o Google Gemini e lê a resposta em voz alta.
-
-`Python` · `Gemini API` · `SpeechRecognition` · `pyttsx3`
+`Python` · `Tkinter` · `ffmpeg` · `Whisper` · `PyMuPDF` · `pytest`
 
 ---
 
