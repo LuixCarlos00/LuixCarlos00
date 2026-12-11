@@ -74,9 +74,10 @@ Médico e Secretária), notificações por e-mail/SMS e login com JWT + verifica
 
 Aplicativo desktop para consultar empresas e pessoas em fontes públicas brasileiras: dados e quadro societário
 de um CNPJ pela BrasilAPI, rede de empresas ligadas em até 4 níveis, consulta de CNPJs em lote e busca de
-registros no Portal da Transparência e no Jusbrasil. Consultas paralelas com fila, cache e controle de limite.
+registros no Portal da Transparência e no Jusbrasil. Inclui um web crawler com Playwright que percorre as páginas
+de resultado e extrai os dados, e consultas paralelas com fila, cache e controle de limite.
 
-`Python` · `Tkinter` · `asyncio` · `aiohttp` · `Playwright` · `BrasilAPI` · `pytest`
+`Python` · `Tkinter` · `Web Crawler` · `Playwright` · `BeautifulSoup` · `asyncio` · `aiohttp` · `BrasilAPI` · `pytest`
 
 ### 🚗 [Gestão de Frota de Veículos](https://github.com/LuixCarlos00/Software_Gestao_de_EntradaSaida_de_Veiculos)
 
